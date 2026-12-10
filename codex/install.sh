@@ -4,7 +4,7 @@
 
 set -euo pipefail
 
-REPO_URL="https://github.com/Suzukitmhr/claude-permission.git"
+REPO_URL="https://github.com/Suzukitmhr/claude-permissions.git"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TEMP_DIR="${TMPDIR:-/tmp}/codex-cli-config-install"
 
