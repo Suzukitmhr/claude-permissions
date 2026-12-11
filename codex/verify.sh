@@ -60,7 +60,7 @@ echo
 echo "=== config.toml check ==="
 
 CONFIG="$CODEX_DIR/config.toml"
-grep -q 'model = "gpt-5.4"' "$CONFIG" && check "gpt-5.4 is set" "ok" || check "gpt-5.4 is set" "fail"
+grep -q 'model = "gpt-6.2-sol"' "$CONFIG" && check "gpt-6.2-sol is set" "ok" || check "gpt-6.2-sol is set" "fail"
 grep -q 'approval_policy = "untrusted"' "$CONFIG" && check "approval_policy is untrusted" "ok" || check "approval_policy is untrusted" "fail"
 grep -q 'sandbox_mode = "workspace-write"' "$CONFIG" && check "workspace-write is set" "ok" || check "workspace-write is set" "fail"
 grep -q 'web_search = "disabled"' "$CONFIG" && check "web_search is disabled" "ok" || check "web_search is disabled" "fail"

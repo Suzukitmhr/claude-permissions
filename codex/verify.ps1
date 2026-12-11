@@ -60,7 +60,7 @@ Write-Host ""
 Write-Host "=== config.toml check ==="
 
 $config = Get-Content $configPath -Raw
-Check "gpt-5.4 is set" ($config -match 'model = "gpt-5\.4"')
+Check "gpt-6.2-sol is set" ($config -match 'model = "gpt-6\.2-sol"')
 Check "approval_policy is untrusted" ($config -match 'approval_policy = "untrusted"')
 Check "workspace-write is set" ($config -match 'sandbox_mode = "workspace-write"')
 Check "web_search is disabled" ($config -match 'web_search = "disabled"')

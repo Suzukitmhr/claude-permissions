@@ -1,4 +1,4 @@
-model = "gpt-5.4"
+model = "gpt-6.2-sol"
 model_provider = "openai"
 personality = "pragmatic"
 model_reasoning_effort = "high"
